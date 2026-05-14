@@ -1,0 +1,10 @@
+**/.vs
+**/.git
+**/bin
+**/obj
+**/*.md
+**/Dockerfile*
+**/docker-compose*
+.gitignore
+.dockerignore
+results/
